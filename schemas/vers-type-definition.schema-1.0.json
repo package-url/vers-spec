@@ -30,6 +30,11 @@
       "description": "The type string for this VERS type.",
       "type": "string",
       "pattern": "^[a-z][a-z0-9-\\.]+$",
+      "not": {
+        "enum": [
+          "example"
+        ]
+      },
       "examples": [
         "semver",
         "maven",

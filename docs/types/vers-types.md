@@ -11,12 +11,11 @@ There is a very wide range of software version schemes. For the development of
 the VERS specification, we are focused on three categories of VERS **types**:
 
 - Package ecosystem VERS **types**: Our initial focus is to define VERS
-  **types** for packages with a registered [PURL (Package-URL) **type**](https://package-url.github.io/www.packageurl.org/docs/purl/purl-spec-purl-types#registered-purl-types).
+  **types** for packages with a registered [PURL (Package-URL) **type**](https://www.packageurl.org/docs/purl/purl-types#registered-purl-types).
 - General VERS **types** : These general version schemes should be reserved
   for special cases.
 - Reserved VERS **types**: These are reserved by the VERS standard for
-  special use in documentation and tests and shall never be registered
-  (see [Clause 5.3.2.1](../specification/standard/Clause-5-VERS-Specification)).
+  special use in documentation and shall never be registered.
 
 ## Package ecosystem VERS types
 Most software package ecosystems have a version scheme. Some variation of
@@ -24,7 +23,7 @@ Most software package ecosystems have a version scheme. Some variation of
 version string, but it does not provide a way to express version ranges.
 
 The following table lists versioning schemes for some common registered [PURL
-(Package-URL) **types**](https://package-url.github.io/www.packageurl.org/docs/purl/purl-spec-purl-types#registered-purl-types).
+(Package-URL) **types**](https://www.packageurl.org/docs/purl/purl-types#registered-purl-types).
 If there is a registered PURL **type** for a package ecosystem, the PURL type
 will also be the name for the VERS **type**.
 
@@ -81,21 +80,11 @@ cases:
 
 ## Reserved VERS types
 
-There are three reserved **types** that are reserved by the VERS standard
-for special use:
+The 'example' **type** is reserved by the VERS standard for special use:
 
 - **example**: a **type** for illustrative **constraints** in documentation.
   A VERS using the 'example' **type** is syntactically valid, but tools should
-  report a warning that the **type** is not registered. No version ordering is
-  defined: **constraints** are taken in the order written and tools shall
-  report an error for any operation that requires comparing versions.
-- **invalid**: a **type** that is intentionally invalid. A VERS whose **type**
-  is 'invalid' is invalid whatever its **constraints** are, and tools shall
-  report an error when they build or parse it.
-- **test**: a **type** for test cases, used when the **type** itself is not
-  the subject of a test. A VERS using the 'test' **type** is syntactically
-  valid, but tools should report a warning that the **type** is not registered.
-  No version ordering is defined, as for 'example'.
+  report a warning that the **type** is not registered.
 
 ## Version comparison conventions
 
