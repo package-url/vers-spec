@@ -14,6 +14,8 @@ the VERS specification, we are focused on three categories of VERS **types**:
   **types** for packages with a registered [PURL (Package-URL) **type**](https://www.packageurl.org/docs/purl/purl-types#registered-purl-types).
 - General VERS **types** : These general version schemes should be reserved
   for special cases.
+- Reserved VERS **types**: These are reserved by the VERS standard for
+  special use in documentation and shall never be registered.
 
 ## Package ecosystem VERS types
 Most software package ecosystems have a version scheme. Some variation of
@@ -75,6 +77,14 @@ cases:
 - **semver**: a VERS **type** that uses the same syntax as SemVer. It follows
   the MAJOR.MINOR.PATCH format and is defined in the Semantic Versioning
   Specification 2.0.0. See https://semver.org/spec/v2.0.0.html.
+
+## Reserved VERS types
+
+The 'example' **type** is reserved by the VERS standard for special use:
+
+- **example**: a **type** for illustrative **constraints** in documentation.
+  A VERS using the 'example' **type** is syntactically valid, but tools should
+  report a warning that the **type** is not registered.
 
 ## Version comparison conventions
 

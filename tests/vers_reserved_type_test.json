@@ -1,0 +1,21 @@
+{
+  "$schema": "https://packageurl.org/vers-schemas/vers-test.schema-0.2.json",
+  "tests": [
+    {
+      "description": "Parsing succeeds for a VERS using the reserved 'example' type: the type is syntactically valid but not registered, so tools should report a warning rather than an error.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "vers:example/1.2.3",
+      "expected_output": {
+        "type": "example",
+        "constraints": [
+          [
+            "",
+            "1.2.3"
+          ]
+        ]
+      },
+      "expected_message": "unregistered VERS type: 'example' is reserved by the VERS standard"
+    }
+  ]
+}
