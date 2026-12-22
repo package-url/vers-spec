@@ -1,10 +1,6 @@
 This README explains the organization of documentation files for the VERS
 specification.
 
-*NB: References to "ECMA-xxx-VERS" will be updated soon to "ECMA-436" soon
-including the https://github.com/Ecma-TC54/ECMA-xxx-VERS repository and the
-related websites.*
-
 # VERS specification documentation
 
 There are two levels of VERS specification documentation:
