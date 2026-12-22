@@ -8,11 +8,11 @@ hide_table_of_contents: false
 # How to parse and validate VERS
 
 ## Terminology
-In this document we use terminology from [ECMA-436 Clause 5](https://ecma-tc54.github.io/ECMA-xxx-VERS/#sec-vers-specification)
-The specific terms are:
+In this document we use terminology from [ECMA-436 Clause 5](https://ecma-tc54.github.io/ECMA-436/#sec-vers-specification). The specific terms are:
 - `type` and `constraints` are standard VERS components
 - `constraint`: refers to one instance of a constraint within a sequence of
-  constraints (the `constraints` component). Each `constraint` is composed of a `comparator` and a `version` where
+  constraints (the `constraints` component). Each `constraint` is composed of
+  a `comparator` and a `version` where:
   - `comparator`is a set of characters defined in Clause 5
   - `version` is the version string within a single `constraint`
 

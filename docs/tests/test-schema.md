@@ -30,37 +30,37 @@ included an automated update to all of the VERS test suite files at:
 - 'base' to 'required'
 - 'advanced' to 'recommended'
 
-This change removes the ambiguity of the **test group** names from the v0.1
+This change removes the ambiguity of the `test_group` names from the v0.1
 VERS test schema by using names that map to Ecma conformance terminology.
 
 ### Test messages
-**Change**: Renamed **expected_failure_reason** to **expected_message**
+**Change**: Renamed `expected_failure_reason` to `expected_message`
 
 The terminology of the version 0.1 VERS test schema did not provide a
 way to provide a test case message for conditions other than failure. Some
 use cases are:
-- When an **input** contains an unregistered VERS **type**. It is important to
-  document that a VERS **type** is not registered because this means that the
-  VERS **type** is effectively unknown across tools and databases that
+- When an `input` contains an unregistered VERS `type`. It is important to
+  document that a VERS `type` is not registered because this means that the
+  VERS `type` is effectively unknown across tools and databases that
   implement VERS.
-- If a test case normalizes test case **input**, then a tool should report a
+- If a test case normalizes test case `input`, then a tool should report a
   message documenting the change.
 
 ### Test types
-**Change**: Renamed **test type** 'roundtrip' to 'validate'.
+**Change**: Renamed `test_type` 'roundtrip' to 'validate'.
 
 The general meaning of a "roundtrip" test was to confirm that a VERS
 tool can parse a canonical VERS into its components and then build a canonical
 VERS from those components. These functions are also known as deserialization
-and serialization. The former 'roundtrip' **test type** did not provide much
+and serialization. The former 'roundtrip' `test_type` did not provide much
 value because the input and output are required to be the same - a VERS tool
 can easily test this "roundtrip" behavior without a test case.
 
 There is a high degree of similarity between the 'parse' and 'validate'
-**test types** in terms of the functions a VERS tool performs. The key
-difference is that the **expected output** from a 'parse' test case is
-an object composed of decoded VERS components and the **expected output**
-from a 'validate' test case is a VERS string. The 'validate' **test type**
+test_types` in terms of the functions a VERS tool performs. The key
+difference is that the `expected_output` from a 'parse' test case is
+an object composed of decoded VERS components and the `expected output`
+from a 'validate' test case is a VERS string. The 'validate' `test_type`
 does not require the input VERS string to be in canonical form.
 
 ## VERS Test Schema v0.1

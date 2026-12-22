@@ -9,7 +9,7 @@ related websites.*
 
 There are two levels of VERS specification documentation:
 - The `docs/specification/standard` folder has selected Markdown files with
-  text that matches the content of [ECMA-436](https://ecma-tc54.github.io/ECMA-xxx-VERS/).
+  text that matches the content of [ECMA-436](https://ecma-tc54.github.io/ECMA-436/).
 - The other files in the `docs/specification` folder are also
   specification documentation, but they are not part of the ECMA-436 Standard.
   These documents provide information to support implementation of the VERS
@@ -18,9 +18,9 @@ There are two levels of VERS specification documentation:
 ## ECMA-436 documentation
 ECMA-436 is the official documentation for the the Version Range Specifier
 (VERS) Standard. The source for this documentation is located at:
-https://github.com/Ecma-TC54/ECMA-xxx-VERS/blob/main/spec.html. The text from
+https://github.com/Ecma-TC54/ECMA-436/blob/main/spec.html. The text from
 this HTML file is processed with Ecma tools to produce an HTML version at:
-https://ecma-tc54.github.io/ECMA-xxx-VERS/.
+https://ecma-tc54.github.io/ECMA-436/.
 
 We keep Markdown copies of selected ECMA-436 files in the
 `docs/specification/standard/` folder because these are files that are likely
@@ -28,7 +28,7 @@ candidates for updates related to other changes in the `vers-spec` repo.
 These files map to ECMA-436 1st Edition as follows:
 
 - Clause 3 Normative references: `Clause-3-Normative-References.md`
-- Clause 5 Package-URL specification: `Clause-5-Package-URL-Specification.md`
+- Clause 5 Package-URL specification: `Clause-5-VERS-Specification.md`
 
 The text formatting in the `docs/specification/standard` files matches the
 official text with some exceptions including:
@@ -39,7 +39,7 @@ official text with some exceptions including:
   Markdown
 
 The other ECMA-436 content is maintained directly in the
-[ECMA-436 repo](https://github.com/Ecma-TC54/ECMA-xxx-VERS). This content
+[ECMA-436 repo](https://github.com/Ecma-TC54/ECMA-436). This content
 includes the following major sections:
 
 - About this specification

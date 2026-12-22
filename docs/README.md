@@ -3,7 +3,7 @@ specification.
 
 ## VERS specification documentation
 The `vers-spec/docs/specification/standard/` ` folder has selected Markdown
-files with text that matches the content of [ECMA-436](https://ecma-tc54.github.io/ECMA-xxx-VERS/).
+files with text that matches the content of [ECMA-436](https://ecma-tc54.github.io/ECMA-436).
 
 The other files in the `vers-spec/docs/specification/` folder are also
 specification documentation, but they are not part of the ECMA-436 standard.
