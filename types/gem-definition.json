@@ -1,9 +1,9 @@
 {
-  "$schema": "https://packageurl.org/schemas/vers-type-definition.schema-0.2.json",
+  "$schema": "https://packageurl.org/vers-schemas/vers-type-definition.schema-1.0.json",
   "$id": "https://packageurl.org/vers-types/gem-definition.json",
   "type": "gem",
   "type_name": "gem versioning",
-  "description": "gem versioning version ranges. Versions are evaluated with the `Gem::Version`",
+  "description": "gem versioning version ranges. Versions are evaluated with the `Gem::Version` class",
   "vers_examples": [
     "vers:gem/>=1.2.0|<1.2.0.1",
     "vers:gem/>=1.1.0.1|<=2.1.0",
