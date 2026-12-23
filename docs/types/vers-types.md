@@ -15,6 +15,22 @@ the VERS specification, we are focused on three categories of VERS `types`:
 - General VERS `types`: These general version schemes should be reserved
   for special cases.
 
+## VERS type definition schema
+
+The VERS `type` definition schema is the reference data model that is
+used to define VERS `types` in a structured way. Each VERS 'type' is specified
+in a JSON document that matches this schema. These JSON documents are then
+used to generate VERS `type` documentation and to support VERS libraries and
+tools so that they can more easily parse, build, and validate VERS by `type`
+in a consistent and standardized manner across programming languages and
+technology stacks.
+
+You can use the following links to view the JSON Schema file directly or
+view an Interactive HTML version created with [JSON Schema for Humans](https://github.com/coveooss/json-schema-for-humans).
+
+- <a href="https://www.packageurl.org/vers-schemas/vers-type-definition.schema-1.0.json" target="_blank">JSON Schema</a> `↗`
+- <a href="/interactive_schemas/vers-type-definition.schema-1.0.html" target="_blank">Interactive HTML</a> `↗`
+
 ## Package ecosystem VERS types
 Most software package ecosystems have a version scheme. Some variation of
 [SemVer](https://semver.org/) is the most popular approach to structure a
@@ -22,7 +38,7 @@ version string, but it does not provide a way to express version ranges.
 
 The following table lists versioning schemes for some common registered [PURL
 (Package-URL) `types`](https://www.packageurl.org/docs/purl/purl-types#registered-purl-types).
-If there is a registered PURL `type` for a package ecosystem, the PURL type
+If there is a registered PURL `type` for a package ecosystem, the PURL `type`
 will also be the name for the VERS `type`.
 
 | type | Description   | Reference URL      |
@@ -43,7 +59,7 @@ will also be the name for the VERS `type`.
 | pypi      | Python uses its own version and version range notation with notable peculiarities for how pre-release and post-release suffixes are used. | https://www.python.org/dev/peps/pep-0440/   |
 | rpm       | RPM distros use their own range notation and they use "epochs" like Debian. | https://rpm-software-management.github.io/rpm/manual/dependencies.html |
 
-## General VERS types
+## General VERS `types`
 
 There are general purpose VERS `types` to be used sparingly for special
 cases:
@@ -80,7 +96,7 @@ cases:
 ## Version comparison conventions
 
 The way two versions are compared as equal, less than or greater than is
-closely related to VERS `types`.
+closely related to each VERS `type`.
 
 - Each package ecosystem may have evolved its own specific version
   string conventions, semantics and comparison procedure. For instance,
