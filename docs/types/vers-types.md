@@ -18,7 +18,7 @@ the VERS specification, we are focused on three categories of VERS `types`:
 ## VERS type definition schema
 
 The VERS `type` definition schema is the reference data model that is
-used to define VERS types in a structured way. Each VERS 'type' is specified
+used to define VERS `types` in a structured way. Each VERS 'type' is specified
 in a JSON document that matches this schema. These JSON documents are then
 used to generate VERS `type` documentation and to support VERS libraries and
 tools so that they can more easily parse, build, and validate VERS by `type`
