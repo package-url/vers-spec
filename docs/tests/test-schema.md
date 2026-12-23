@@ -57,7 +57,7 @@ value because the input and output are required to be the same - a VERS tool
 can easily test this "roundtrip" behavior without a test case.
 
 There is a high degree of similarity between the 'parse' and 'validate'
-test_types` in terms of the functions a VERS tool performs. The key
+`test_types` in terms of the functions a VERS tool performs. The key
 difference is that the `expected_output` from a 'parse' test case is
 an object composed of decoded VERS components and the `expected output`
 from a 'validate' test case is a VERS string. The 'validate' `test_type`

@@ -28,7 +28,7 @@ There are two other places in this repository with important VERS `type` data:
 - VERS `type`-specific tests. These test files are in the [`tests/`](https://github.com/package-url/vers-spec/tree/main/tests/)
   directory with the VERS `type` as the prefix to the test file name.
 
-## PURL Type Tests
+## VERS Type Tests
 Each JSON file in the `vers-spec/tests/` directory is required to follow the
 VERS Test Schema located at: [`schemas/vers-test.schema-0.2.json`](https://github.com/package-url/vers-spec/blob/main/schemas/vers-test.schema-0.2.json).
 The goals for the VERS Test Schema are:
@@ -40,7 +40,7 @@ The goals for the VERS Test Schema are:
   recommended for tools to normalize or otherwise improve invalid input VERS
   data so that it can pass the required tests
 
-NB: The VERS Test Schema is not currently included in the [ECMA-xxx-VERS](https://ecma-tc54.github.io/ECMA-427/)
+NB: The VERS Test Schema is not currently included in the [ECMA-436](https://ecma-tc54.github.io/ECMA-436/)
 standard. It is version 0.2 and is currently pending some significant
 improvements.
 

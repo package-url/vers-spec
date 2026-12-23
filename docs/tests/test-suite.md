@@ -77,26 +77,26 @@ There are nine VERS `test_types`:
 
 ### `input`
 - `input` may be a VERS string or an object containing VERS components.
-- input`does not need to be in canonical form, but a test case with
+- `input` does not need to be in canonical form, but a test case with
   non-canonical input shall fail when the `test_group` is 'required'.
 
 ### `expected_output`
-`expected output` is either a canonical VERS string or an object containing
+`expected_output` is either a valid VERS string or an object containing
 a set of decoded VERS components.
-- If `expected_failure` is true, then `expected output` is null.
-- If `expected_failure` is false, then `expected output` is required.
+- If `expected_failure` is true, then `expected_output` is null.
+- If `expected_failure` is false, then `expected_output` is required.
 
 ### `expected_failure`
 `expected_failure` is true if the test `input` is expected to fail
 according to the function defined by the `test_type`.
 
 ### `expected_message`
-`expected message` either documents the reason that a test case results in a
+`expected_message` either documents the reason that a test case results in a
 failure or provides information about the result of the test case. It should
 be descriptive without duplicating the test case `description.
-- If `expected_failure` is true, then `expected message` is
+- If `expected_failure` is true, then `expected_message` is
   required.
-- If `expected_failure` is false, then `expected message` is not required,
+- If `expected_failure` is false, then `expected_message` is not required,
   but is recommended when an `input` contains an unregistered VERS `type`.
   It is important to document that a VERS `type`is not registered because
   this means that the VERS `type` is effectively unknown across the tools
