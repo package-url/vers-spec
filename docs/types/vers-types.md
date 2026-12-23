@@ -73,7 +73,7 @@ cases:
   in https://datatracker.ietf.org/doc/html/rfc3629.
 - 'none': a general VERS `type` for a range containing no versions.
   'vers:none/*' is the only valid VERS form for this `type`.
-- semver': a VERS `type` that uses the same syntax as SemVer. It follows
+- 'semver': a VERS `type` that uses the same syntax as SemVer. It follows
   the MAJOR.MINOR.PATCH format and is defined in the Semantic Versioning
   Specification 2.0.0. See https://semver.org/spec/v2.0.0.html.
 
