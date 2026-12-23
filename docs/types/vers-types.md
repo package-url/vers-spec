@@ -8,10 +8,10 @@ hide_table_of_contents: false
 # VERS types
 
 There is a very wide range of software version schemes. For the development of
-the VERS specification, we are focused on three VERS `type` categories:
+the VERS specification, we are focused on three categories of VERS `types`:
 
 - Package ecosystem VERS `types`: Our initial focus is to define VERS
-  `types` for packages with a registered [PURL (Package-URL) `type`](https://www.packageurl.org/docs/purl/purl-types#registered-purl-types).
+ `types` for packages with a registered [PURL (Package-URL) `type`](https://www.packageurl.org/docs/purl/purl-types#registered-purl-types).
 - General VERS `types`: These general version schemes should be reserved
   for special cases.
 
@@ -61,9 +61,10 @@ will also be the name for the VERS `type`.
 
 ## General VERS `types`
 
-There are general purpose VERS `types`` to be used for special cases:
+There are general purpose VERS `types` to be used sparingly for special
+cases:
 
-- 'all': a general VERS `type`for a range containing all
+- 'all': a general VERS `type` for a range containing all
   versions. 'vers:all/*' is the only valid VERS form for this `type`.
 - 'datetime': a general VERS `type` that uses a timestamp for comparison.
   The timestamp must adhere to RFC3339, section 5.6. See
@@ -71,7 +72,8 @@ There are general purpose VERS `types`` to be used for special cases:
   datetime values use an uppercase 'T' date/time separator and an uppercase
   'Z' UTC designator. Lowercase 't' and 'z' are permitted by RFC3339, but are
   non-canonical for VERS. The colon ':' characters used within the time and
-  UTC offset are part of the datetime version string and shall not be percent-encoded.
+  UTC offset are part of the datetime version string and shall not be
+  percent-encoded.
 - 'generic': a general VERS `type` using a comparison algorithm which
   will be specified later, likely based on a split on any wholly alpha or
   wholly numeric segments and dealing with digit and string
@@ -83,11 +85,11 @@ There are general purpose VERS `types`` to be used for special cases:
   version should stop at the first character that is not a digit or a dot.
 - 'lexicographic': a general VERS `type` that compares versions based on
   lexicographic order, interpreted as UTF-8. Strings should be compared
-  byte-wise as unsigned bytes without normalisation. UTF-8 encoding is defined
+  byte-wise as unsigned bytes without normalization. UTF-8 encoding is defined
   in https://datatracker.ietf.org/doc/html/rfc3629.
 - 'none': a general VERS `type` for a range containing no versions.
-  'vers:none/*' is the only valid VERS form for this scheme.
-- 'semver' a VERS `type` that uses the same syntax as SemVer. It follows
+  'vers:none/*' is the only valid VERS form for this `type`.
+- semver': a VERS `type` that uses the same syntax as SemVer. It follows
   the MAJOR.MINOR.PATCH format and is defined in the Semantic Versioning
   Specification 2.0.0. See https://semver.org/spec/v2.0.0.html.
 
