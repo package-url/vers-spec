@@ -30,14 +30,14 @@ def generate_documentation(definition) -> str:
     lines.append("")
 
     # Native <-> VERS example mappings (optional)
-    if native_examples := definition.get("native_and_vers_equivalent_examples"):
+    if native_examples := definition.get("native_range_and_vers_equivalent_examples"):
         lines.append("## Native Range to VERS Examples")
         lines.append("")
         lines.append("| Native Range | VERS Range | Note |")
         lines.append("|--------------|------------|------|")
         for ex in native_examples:
             native_range = ex["native_range"].replace("|", "\\|")
-            vers_range = ex["vers_range"].replace("|", "\\|")
+            vers_range = ex["vers"].replace("|", "\\|")
             note = ex.get("note", "").replace("|", "\\|")
             lines.append(f"| `{native_range}` | `{vers_range}` | {note} |")
         lines.append("")
