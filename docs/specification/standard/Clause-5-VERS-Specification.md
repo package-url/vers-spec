@@ -45,7 +45,7 @@ This is how each of the separator characters is used:
 ## 5.3 Rules for each VERS component
 
 ### 5.3.1 Scheme
-- The `scheme` is a constant with the value "vers".
+- The `scheme` is a constant with the value 'vers'
 - The `scheme` shall be followed by an unencoded colon ':'.
 
 ### 5.3.2 Type
@@ -98,7 +98,7 @@ for conforming tools to validate the VERS `type` component:
 ### 5.3.3 Constraints
 - The `constraints` component shall be preceded by an unencoded
   '/' slash separator and shall contain one or more `constraints`.
-- Each segment of the `constraints` component is called a `constraints`.
+- Each segment of the `constraints` component is called a `constraint`.
   Each `constraint` is composed of either a single `version` as in
   '1.2.3' or the combination of a `comparator` and a `version` as in
   '>=2.0.0'.
