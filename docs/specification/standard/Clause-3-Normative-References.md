@@ -11,6 +11,6 @@ https://datatracker.ietf.org/doc/html/rfc3986
 The Unicode Consortium, The Unicode Standard
 https://www.unicode.org/versions/latest/
 
-JSON Schema version 2020-12,*JSON Schema : A Media Type for Describing JSON Documents.
+JSON Schema version 2020-12,*JSON Schema: A Media Type for Describing JSON Documents.
 https://json-schema.org/draft/2020-12/json-schema-core
 
